@@ -1,16 +1,133 @@
-# React + Vite
+🛒 TechHub Commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+TechHub Commerce is a modern e-commerce web application built with React, Vite, and React Router. The project demonstrates component-based architecture, dynamic routing, reusable UI components, and responsive design principles for an online electronics shopping platform.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Modern React 19 application
+- Fast development with Vite
+- Dynamic page navigation using React Router
+- Reusable component architecture
+- Responsive user interface
+- Product browsing experience
+- Optimized performance
+- Clean and maintainable code structure
+- ESLint/Oxlint based code quality checks
+- Deployment-ready configuration for Vercel
 
-## React Compiler
+🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Frontend
 
-## Expanding the Oxlint configuration
+- React 19
+- React DOM
+- React Router DOM
+- Lucide React Icons
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Build Tools
+
+- Vite
+- Oxlint
+
+Deployment
+
+- Vercel
+
+📂 Project Structure
+
+e-commerce/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── routes/
+│   ├── assets/
+│   └── main.jsx
+│
+├── index.html
+├── vite.config.js
+├── vercel.json
+├── package.json
+└── README.md
+
+⚙️ Installation
+
+Clone the repository:
+
+git clone https://github.com/your-username/techhub-commerce.git
+
+Navigate to the project folder:
+
+cd techhub-commerce
+
+Install dependencies:
+
+npm install
+
+▶️ Running the Project
+
+Start the development server:
+
+npm run dev
+
+Open:
+
+http://localhost:5173
+
+📦 Build for Production
+
+npm run build
+
+Preview the production build:
+
+npm run preview
+
+🔍 Linting
+
+Run code quality checks:
+
+npm run lint
+
+🌐 Deployment
+
+The project includes a Vercel configuration for seamless deployment.
+
+Deploy using:
+
+vercel
+
+or connect the GitHub repository directly to Vercel.
+
+🎯 Learning Objectives
+
+This project demonstrates:
+
+- React Component Architecture
+- React Router Navigation
+- Dynamic Routes
+- Props and State Management
+- Modern Frontend Development
+- Responsive UI Design
+- Project Deployment Workflow
+
+📸 Screenshots
+
+Add screenshots of:
+
+- Home Page
+- Product Listing Page
+- Product Details Page
+- Cart Page (if implemented)
+- Responsive Mobile View
+
+👨‍💻 Author
+
+Triveni Penuguduru
+
+B.Tech CSE (Data Science)
+GIET University, Gunupur
+
+📄 License
+
+This project is created for educational and learning purposes.
